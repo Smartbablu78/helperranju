@@ -1,0 +1,528 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top left, #063a91 0%, transparent 35%),
+        radial-gradient(ellipse at bottom right, #004bba 0%, transparent 35%),
+        linear-gradient(145deg, #020817, #031333 55%, #02091d);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+.background-glow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(0, 120, 255, .17), transparent 25%),
+        radial-gradient(circle at 85% 80%, rgba(0, 190, 255, .13), transparent 25%);
+}
+
+.main-card {
+    width: 100%;
+    max-width: 870px;
+    position: relative;
+    padding: 55px 35px 30px;
+    text-align: center;
+    border: 2px solid rgba(0, 190, 255, .8);
+    border-radius: 58px;
+    background:
+        linear-gradient(150deg, rgba(7, 30, 76, .97), rgba(1, 10, 32, .98));
+    box-shadow:
+        0 0 20px rgba(0, 145, 255, .5),
+        0 0 55px rgba(0, 100, 255, .3),
+        inset 0 0 35px rgba(0, 125, 255, .12);
+    overflow: hidden;
+}
+
+/* TELEGRAM LOGO */
+
+.logo-area {
+    width: 310px;
+    height: 310px;
+    margin: 0 auto 35px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.telegram-logo {
+    width: 245px;
+    height: 245px;
+    padding: 10px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #00dfff, #0050d9);
+    border: 5px solid #70efff;
+    box-shadow:
+        0 0 20px #00cfff,
+        0 0 45px rgba(0, 160, 255, .8),
+        inset 0 0 20px rgba(255,255,255,.5);
+    position: relative;
+    z-index: 2;
+}
+
+.telegram-logo svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 7px 5px rgba(0,0,0,.35));
+}
+
+.orbit {
+    position: absolute;
+    width: 340px;
+    height: 120px;
+    border: 4px solid transparent;
+    border-top-color: #00dfff;
+    border-bottom-color: #008dff;
+    border-radius: 50%;
+    transform: rotate(-20deg);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+.orbit-two {
+    width: 350px;
+    height: 145px;
+    transform: rotate(155deg);
+    border-top-color: rgba(0, 220, 255, .6);
+    border-bottom-color: transparent;
+}
+
+/* HEADING */
+
+.main-heading {
+    font-size: clamp(38px, 7vw, 82px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    color: #f5f7ff;
+    text-shadow: 0 5px 5px rgba(0,0,0,.7);
+    line-height: 1.2;
+}
+
+.main-heading span {
+    background: linear-gradient(90deg, #39baff, #00eaff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.heading-line {
+    width: 95%;
+    height: 3px;
+    margin: 15px auto 28px;
+    background: linear-gradient(90deg, transparent, #008cff, #e4aaff, #00eaff, transparent);
+    box-shadow: 0 0 15px #00bfff;
+}
+
+/* DESCRIPTION */
+
+.description {
+    font-size: clamp(17px, 3vw, 36px);
+    line-height: 1.55;
+    font-weight: 600;
+    color: #e0edff;
+    margin-bottom: 48px;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.feature-box,
+.community-info {
+    min-height: 103px;
+    padding: 20px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    border: 2px solid rgba(65, 145, 255, .8);
+    border-radius: 60px;
+    background: linear-gradient(145deg, #092b65, #020e2b);
+    box-shadow:
+        0 0 15px rgba(0, 105, 255, .3),
+        inset 0 0 15px rgba(0, 140, 255, .15);
+    font-size: clamp(18px, 3vw, 35px);
+    font-weight: 700;
+}
+
+.feature-icon {
+    font-size: 1.6em;
+}
+
+.community-info {
+    width: fit-content;
+    margin: 22px auto 35px;
+    padding: 18px 48px;
+    border-color: #7662ff;
+}
+
+.info-icon {
+    font-size: 26px;
+    color: #ffffff;
+}
+
+/* CONTINUE BUTTON */
+
+.continue-button {
+    width: 100%;
+    min-height: 155px;
+    padding: 20px 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    text-decoration: none;
+    color: white;
+    border-radius: 100px;
+    border: 3px solid #61edff;
+    background:
+        linear-gradient(110deg, #008cff, #0054e9 50%, #007cff);
+    box-shadow:
+        0 0 15px #00cfff,
+        0 0 35px rgba(0, 130, 255, .7),
+        inset 0 5px 15px rgba(255,255,255,.35),
+        inset 0 -8px 15px rgba(0,0,100,.3);
+    transition: transform .25s ease, box-shadow .25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.continue-button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(
+        100deg,
+        transparent,
+        rgba(255,255,255,.25),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left .6s ease;
+}
+
+.continue-button:hover::before {
+    left: 130%;
+}
+
+.continue-button:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 25px #00dfff,
+        0 0 55px rgba(0, 130, 255, .85),
+        inset 0 5px 15px rgba(255,255,255,.4);
+}
+
+.telegram-button-icon {
+    width: 95px;
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.telegram-button-icon svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 5px 4px rgba(0,0,0,.35));
+}
+
+.button-divider {
+    width: 3px;
+    height: 85px;
+    background: rgba(255,255,255,.8);
+}
+
+.button-text {
+    font-size: clamp(28px, 5vw, 62px);
+    font-weight: 900;
+    letter-spacing: -1px;
+    text-shadow: 0 3px 5px rgba(0,0,0,.35);
+    white-space: nowrap;
+}
+
+.button-arrow {
+    font-size: 65px;
+    font-weight: 500;
+}
+
+/* ACCESS STATUS */
+
+.access-status {
+    margin: 48px 12px 0;
+    min-height: 125px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    border: 2px solid #1265d9;
+    border-radius: 60px;
+    background: linear-gradient(130deg, #061b42, #020c27);
+    box-shadow:
+        0 0 15px rgba(0,100,255,.3),
+        inset 0 0 20px rgba(0,100,255,.12);
+}
+
+.status-dot {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #00f58b;
+    flex-shrink: 0;
+    box-shadow:
+        0 0 12px #00ff9d,
+        0 0 30px rgba(0,255,140,.8);
+}
+
+.access-status p {
+    font-size: clamp(17px, 2.8vw, 32px);
+    line-height: 1.4;
+    color: #e1edff;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 48px 0 25px;
+}
+
+.footer p {
+    font-size: clamp(19px, 3vw, 34px);
+    font-weight: 800;
+    color: #00eaff;
+    white-space: nowrap;
+}
+
+.footer-line {
+    flex: 1;
+    max-width: 130px;
+    height: 3px;
+    background: #00eaff;
+    box-shadow: 0 0 10px #00dfff;
+}
+
+/* DISCLAIMER */
+
+.disclaimer {
+    min-height: 115px;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    border: 3px solid #ffd000;
+    border-radius: 55px;
+    background: linear-gradient(120deg, #271c04, #080c18);
+    box-shadow:
+        0 0 15px rgba(255, 190, 0, .55),
+        inset 0 0 20px rgba(255, 190, 0, .1);
+}
+
+.warning-icon {
+    font-size: 65px;
+    color: #ffd000;
+    flex-shrink: 0;
+}
+
+.warning-divider {
+    width: 3px;
+    height: 75px;
+    background: #ffe28a;
+    flex-shrink: 0;
+}
+
+.disclaimer p {
+    color: #ffe24b;
+    font-size: clamp(16px, 2.7vw, 29px);
+    font-weight: 800;
+    line-height: 1.35;
+    text-align: left;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .main-card {
+        padding: 35px 18px 25px;
+        border-radius: 35px;
+    }
+
+    .logo-area {
+        width: 210px;
+        height: 210px;
+        margin-bottom: 25px;
+    }
+
+    .telegram-logo {
+        width: 165px;
+        height: 165px;
+    }
+
+    .orbit {
+        width: 235px;
+        height: 90px;
+    }
+
+    .orbit-two {
+        width: 240px;
+        height: 100px;
+    }
+
+    .main-heading {
+        font-size: clamp(31px, 8vw, 45px);
+        letter-spacing: -1.5px;
+    }
+
+    .description {
+        font-size: 17px;
+        margin-bottom: 28px;
+    }
+
+    .features {
+        gap: 12px;
+    }
+
+    .feature-box {
+        min-height: 65px;
+        padding: 13px 17px;
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    .community-info {
+        min-height: 65px;
+        margin: 15px auto 25px;
+        padding: 12px 25px;
+        font-size: 17px;
+    }
+
+    .continue-button {
+        min-height: 85px;
+        padding: 12px 14px;
+        gap: 13px;
+        border-radius: 60px;
+    }
+
+    .telegram-button-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .button-divider {
+        height: 48px;
+        width: 2px;
+    }
+
+    .button-text {
+        font-size: clamp(23px, 5.5vw, 31px);
+        letter-spacing: -.5px;
+    }
+
+    .button-arrow {
+        font-size: 32px;
+    }
+
+    .access-status {
+        margin: 30px 0 0;
+        min-height: 95px;
+        padding: 15px;
+        gap: 15px;
+        border-radius: 30px;
+    }
+
+    .status-dot {
+        width: 19px;
+        height: 19px;
+    }
+
+    .access-status p {
+        font-size: 16px;
+    }
+
+    .footer {
+        gap: 12px;
+        margin: 32px 0 20px;
+    }
+
+    .footer p {
+        font-size: 17px;
+    }
+
+    .footer-line {
+        max-width: 45px;
+    }
+
+    .disclaimer {
+        min-height: 85px;
+        padding: 12px;
+        gap: 12px;
+        border-radius: 30px;
+    }
+
+    .warning-icon {
+        font-size: 35px;
+    }
+
+    .warning-divider {
+        height: 50px;
+        width: 2px;
+    }
+
+    .disclaimer p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .button-text {
+        font-size: 21px;
+    }
+
+    .button-arrow {
+        font-size: 27px;
+    }
+
+    .telegram-button-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .continue-button {
+        gap: 9px;
+        padding: 10px;
+    }
+}
